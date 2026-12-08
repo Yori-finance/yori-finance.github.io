@@ -1,9 +1,8 @@
 ---
-title: Yori Privacy Policy
+layout: page
+title: Privacy Policy
 ---
 {% raw %}
-# Yori Privacy Policy
-
 **Effective date:** {{EFFECTIVE_DATE}}
 
 Yori is a personal spending tracker for iPhone made by {{DEVELOPER_NAME}} ("we", "us"). This policy explains what happens to your information when you use Yori.

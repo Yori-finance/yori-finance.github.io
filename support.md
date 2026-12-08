@@ -1,8 +1,7 @@
 ---
-title: Yori Support
+layout: page
+title: Support
 ---
-
-# Yori Support
 
 Need help with Yori? Email **yori-info@pm.me** and we'll reply within 2 business days. Please include your iPhone model, iOS version and Yori version (Settings > General > iPhone Storage > Yori shows the version).
 

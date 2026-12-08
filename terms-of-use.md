@@ -1,9 +1,8 @@
 ---
-title: Yori Terms of Use
+layout: page
+title: Terms of Use
 ---
 {% raw %}
-# Yori Terms of Use
-
 **Effective date:** {{EFFECTIVE_DATE}}
 
 These terms apply to your use of Yori, an iPhone app made by {{DEVELOPER_NAME}} ("we", "us"). Yori is licensed to you under Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) (the "Standard EULA"), and these terms add to it. If the two conflict, the Standard EULA applies.
