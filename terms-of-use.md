@@ -3,9 +3,9 @@ layout: page
 title: Terms of Use
 ---
 {% raw %}
-**Effective date:** {{EFFECTIVE_DATE}}
+**Effective date:** 09.12.2026
 
-These terms apply to your use of Yori, an iPhone app made by {{DEVELOPER_NAME}} ("we", "us"). Yori is licensed to you under Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) (the "Standard EULA"), and these terms add to it. If the two conflict, the Standard EULA applies.
+These terms apply to your use of Yori, an iPhone app made by Aleksa Stankovic ("we", "us"). Yori is licensed to you under Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) (the "Standard EULA"), and these terms add to it. If the two conflict, the Standard EULA applies.
 
 ## 1. Not financial advice
 
@@ -46,5 +46,5 @@ These terms are governed by the laws of Sweden, without affecting any mandatory 
 
 ## Contact
 
-{{DEVELOPER_NAME}}, yori-info@pm.me
+Aleksa Stankovic, yori-info@pm.me
 {% endraw %}
