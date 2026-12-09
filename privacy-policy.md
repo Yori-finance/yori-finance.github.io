@@ -35,11 +35,11 @@ To work, Yori saves the following **only on your iPhone**, inside the app's priv
 
 If you use iCloud sync, Yori stores a copy of the data listed above in the private area of **your own iCloud account**, using Apple's CloudKit, so it stays up to date on your devices. Only your Apple Account can read this data. We cannot see or access it. Apple stores it under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). You can turn sync off at any time in iOS Settings > [your name] > iCloud.
 
-## Exchange rates
+<!--## Exchange rates
 
 To convert between currencies, Yori downloads the current exchange-rate table from our own rate service over an encrypted connection. The rates come from {{RATES_SOURCE}}. The request contains no information about you: not your currencies, amounts, expenses, or any identifier for you or your device. Yori stores the downloaded rates on your device and refreshes them about once a day.
 
-Our rate service runs on [Cloudflare](https://www.cloudflare.com/privacypolicy/), which receives your device's IP address only to deliver the response and protect the service from abuse. We do not log, store or analyse IP addresses or any other request details, and we do not use them to work out your location.
+Our rate service runs on [Cloudflare](https://www.cloudflare.com/privacypolicy/), which receives your device's IP address only to deliver the response and protect the service from abuse. We do not log, store or analyse IP addresses or any other request details, and we do not use them to work out your location. -->
 
 ## What we collect
 
