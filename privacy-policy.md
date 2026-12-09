@@ -11,7 +11,7 @@ Yori is a personal spending tracker for iPhone made by Aleksa Stankovic ("we", "
 
 - **We do not collect any of your data.** Everything you enter in Yori stays on your iPhone and, if you use iCloud sync, in your own iCloud account, which only you can access.
 - Yori has **no accounts, no analytics, no advertising and no tracking**.
-- Our only server is a small service that hands out exchange rates. Yori downloads the rate table from it and never sends your expenses or anything about you.
+- <!--Our only server is a small service that hands out exchange rates. Yori downloads the rate table from it and never sends your expenses or anything about you.-->
 - Yori **never connects to your bank** and never asks for bank logins.
 - We **cannot see, recover or delete** your data, because we never have it.
 
