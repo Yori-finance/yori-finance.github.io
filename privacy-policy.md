@@ -3,9 +3,9 @@ layout: page
 title: Privacy Policy
 ---
 {% raw %}
-**Effective date:** {{EFFECTIVE_DATE}}
+**Effective date:** 09.12.2026
 
-Yori is a personal spending tracker for iPhone made by {{DEVELOPER_NAME}} ("we", "us"). This policy explains what happens to your information when you use Yori.
+Yori is a personal spending tracker for iPhone made by Aleksa Stankovic ("we", "us"). This policy explains what happens to your information when you use Yori.
 
 ## The short version
 
@@ -83,6 +83,6 @@ If Yori starts handling data differently (for example, adding a new online servi
 
 ## Contact
 
-{{DEVELOPER_NAME}}, Sweden
+Aleksa Stankovic, Sweden
 Email: yori-info@pm.me
 {% endraw %}
